@@ -1,8 +1,8 @@
 ## João Pedro Ferreira
 
-Hi, I'm João Pedro, a Computer Science student at [UNISAGRADO](https://unisagrado.edu.br) in Bauru, SP, Brazil. I like building things end to end, from computer vision pipelines to games and web systems, and I learn best by shipping real projects.
+Estagiário Java na Yank Solutions · Ciência da Computação na UNISAGRADO · APIs em Java/Spring e Python, visão computacional e IA generativa.
 
-Right now I'm working on [AutoLeitura](https://github.com/joaopferreira7/AutoLeitura), which reads water and energy meters from photos with YOLOv8 and a CRNN, and on [Lumi: Voo na Caverna](https://github.com/joaopferreira7/lumi-voo-na-caverna), a 2D game in Unity. Outside of class I build [FinTrack](https://github.com/joaopferreira7/FinTrack), a personal finance web app in Flask.
+Right now I'm working on [DocumentFlow](https://github.com/joaopferreira7/document-flow), an API in Java 21 and Spring Boot that cross-checks invoices, purchase orders and payments and flags what doesn't match, such as a price above the order or an invoice paid twice. It is multi-tenant, with JWT, integration tests on Testcontainers and CI; phase 1 is done. I also keep [FinTrack](https://github.com/joaopferreira7/FinTrack), a layered personal finance REST API in Flask with JWT, tests in CI and Docker.
 
 Most of my university projects are built in teams. You can find them pinned below or on my [portfolio](https://joaopferreira.vercel.app).
 
@@ -12,6 +12,8 @@ Most of my university projects are built in teams. You can find them pinned belo
 
 #### Technologies and tools
 
+[![JAVA](https://img.shields.io/badge/java-000000?style=for-the-badge&logo=openjdk&logoColor=white)]()
+[![SPRING](https://img.shields.io/badge/spring_boot-000000?style=for-the-badge&logo=springboot&logoColor=white)]()
 [![PYTHON](https://img.shields.io/badge/python-000000?style=for-the-badge&logo=python&logoColor=white)]()
 [![CSHARP](https://img.shields.io/badge/c%23-000000?style=for-the-badge&logo=dotnet&logoColor=white)]()
 [![JAVASCRIPT](https://img.shields.io/badge/javascript-000000?style=for-the-badge&logo=javascript&logoColor=white)]()
@@ -22,9 +24,10 @@ Most of my university projects are built in teams. You can find them pinned belo
 [![OPENCV](https://img.shields.io/badge/opencv-000000?style=for-the-badge&logo=opencv&logoColor=white)]()
 [![UNITY](https://img.shields.io/badge/unity-000000?style=for-the-badge&logo=unity&logoColor=white)]()
 [![UNREAL](https://img.shields.io/badge/unreal_engine-000000?style=for-the-badge&logo=unrealengine&logoColor=white)]()
+[![POSTGRESQL](https://img.shields.io/badge/postgresql-000000?style=for-the-badge&logo=postgresql&logoColor=white)]()
 [![MYSQL](https://img.shields.io/badge/mysql-000000?style=for-the-badge&logo=mysql&logoColor=white)]()
-[![MONGODB](https://img.shields.io/badge/mongodb-000000?style=for-the-badge&logo=mongodb&logoColor=white)]()
 [![SQLITE](https://img.shields.io/badge/sqlite-000000?style=for-the-badge&logo=sqlite&logoColor=white)]()
+[![REDIS](https://img.shields.io/badge/redis-000000?style=for-the-badge&logo=redis&logoColor=white)]()
 [![DOCKER](https://img.shields.io/badge/docker-000000?style=for-the-badge&logo=docker&logoColor=white)]()
 [![GIT](https://img.shields.io/badge/git-000000?style=for-the-badge&logo=git&logoColor=white)]()
 
